@@ -1,0 +1,12 @@
+# Ignore all training and validation batch images/plots to save space
+**/classify/**/*.jpg
+**/classify/**/*.jpeg
+**/classify/**/*.png
+**/detect/**/*.jpg
+**/detect/**/*.jpeg
+**/detect/**/*.png
+
+# Ignore local environment and system files
+.ipynb_checkpoints/
+__pycache__/
+.vscode/
